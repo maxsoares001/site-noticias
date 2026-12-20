@@ -47,13 +47,13 @@ form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;bor
 .form-comentario{display:grid;gap:10px;margin:16px 0}.form-comentario input,.form-comentario textarea{padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-family:inherit}.form-comentario button{background:var(--brand);color:#fff;border:0;padding:12px;border-radius:8px;font-weight:700;cursor:pointer}.comentario{border:1px solid var(--border);border-radius:10px;padding:14px;margin:10px 0;background:var(--surface)}.comentario small{color:var(--muted)}
 
 .barra-compartilhar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.btn-compartilhar{border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer;color:#fff;background:var(--brand)}
-.btn-compartilhar.whatsapp{background:#25d366;color:#06351a}
-.btn-compartilhar.facebook{background:#1877f2}
-.btn-compartilhar.x{background:#111}
-.btn-compartilhar.copiar{background:var(--bg);color:var(--text);border:1px solid var(--border)}
+.btn-compartilhar{width:44px;height:44px;border:0;border-radius:50%;padding:0;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;background:var(--brand);flex:none}
+.btn-compartilhar svg{width:22px;height:22px;fill:#fff;display:block}
+.btn-compartilhar.facebook{background:#0866ff}
+.btn-compartilhar.whatsapp{background:#25d366}
+.btn-compartilhar.x{background:#000}
 .btn-compartilhar.imprimir{background:var(--brand2)}
-.btn-compartilhar:hover{filter:brightness(1.08)}
+.btn-compartilhar:hover{filter:brightness(1.1);transform:translateY(-1px)}
 @media print{
   .topo,.cabecalho,.menu,.rodape,.barra-compartilhar,.reacoes,.comentarios,.relacionadas,.anuncio,.afiliado{display:none!important}
   body{background:#fff!important;color:#000!important}
