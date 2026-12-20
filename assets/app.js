@@ -70,3 +70,41 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (botaoEnviar) { botaoEnviar.disabled = false; botaoEnviar.textContent = 'Enviar comentário'; }
   };
 });
+
+document.addEventListener('DOMContentLoaded', async () => {
+  const caixa = document.getElementById('relacionadas');
+  if (!caixa) return;
+  const base = document.body.dataset.base || '';
+  try {
+    const lista = await (await fetch(base + 'noticias.json')).json();
+    const atual = location.pathname.split('/').pop();
+    const outras = lista.filter(n => !n.url.endsWith(atual)).slice(0, 3);
+    caixa.innerHTML = outras.map(n => cartao(n, base)).join('');
+  } catch (e) {}
+});
+
+// ===== Compartilhar e imprimir (entra sozinho em toda postagem) =====
+document.addEventListener('DOMContentLoaded', () => {
+  const artigo = document.querySelector('.artigo');
+  if (!artigo || !artigo.querySelector('h1')) return;
+  const titulo = artigo.querySelector('h1').textContent.trim();
+  const url = location.href;
+  const texto = encodeURIComponent(titulo + ' — ' + url);
+  const barra = document.createElement('div');
+  barra.className = 'barra-compartilhar';
+  barra.innerHTML =
+    '<strong>Compartilhar:</strong>' +
+    '<a class="btn-compartilhar whatsapp" target="_blank" rel="noopener" href="https://wa.me/?text=' + texto + '">WhatsApp</a>' +
+    '<a class="btn-compartilhar facebook" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '">Facebook</a>' +
+    '<a class="btn-compartilhar x" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=' + encodeURIComponent(titulo) + '&url=' + encodeURIComponent(url) + '">X</a>' +
+    '<button type="button" class="btn-compartilhar copiar">Copiar link</button>' +
+    '<button type="button" class="btn-compartilhar imprimir">🖨️ Imprimir</button>';
+  const meta = artigo.querySelector('.meta');
+  if (meta) meta.after(barra); else artigo.querySelector('h1').after(barra);
+  barra.querySelector('.copiar').onclick = async e => {
+    try { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copiado! ✅'; }
+    catch (err) { e.target.textContent = 'Copie da barra de endereço'; }
+    setTimeout(() => e.target.textContent = 'Copiar link', 2500);
+  };
+  barra.querySelector('.imprimir').onclick = () => window.print();
+});

@@ -45,3 +45,20 @@ form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;bor
 .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}.galeria img{border-radius:10px;width:100%;height:180px;object-fit:cover}.reacoes{margin:26px 0;padding:18px;border:1px solid var(--border);border-radius:12px}.reacoes-botoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.reacoes button{background:var(--bg);border:1px solid var(--border);color:var(--text);border-radius:999px;padding:9px 14px;cursor:pointer;font-size:15px}.reacoes button.escolhido{background:var(--brand);color:#fff;border-color:var(--brand)}.comentarios{margin-top:30px}
 
 .form-comentario{display:grid;gap:10px;margin:16px 0}.form-comentario input,.form-comentario textarea{padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-family:inherit}.form-comentario button{background:var(--brand);color:#fff;border:0;padding:12px;border-radius:8px;font-weight:700;cursor:pointer}.comentario{border:1px solid var(--border);border-radius:10px;padding:14px;margin:10px 0;background:var(--surface)}.comentario small{color:var(--muted)}
+
+.barra-compartilhar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0;padding:12px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.btn-compartilhar{border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer;color:#fff;background:var(--brand)}
+.btn-compartilhar.whatsapp{background:#25d366;color:#06351a}
+.btn-compartilhar.facebook{background:#1877f2}
+.btn-compartilhar.x{background:#111}
+.btn-compartilhar.copiar{background:var(--bg);color:var(--text);border:1px solid var(--border)}
+.btn-compartilhar.imprimir{background:var(--brand2)}
+.btn-compartilhar:hover{filter:brightness(1.08)}
+@media print{
+  .topo,.cabecalho,.menu,.rodape,.barra-compartilhar,.reacoes,.comentarios,.relacionadas,.anuncio,.afiliado{display:none!important}
+  body{background:#fff!important;color:#000!important}
+  .conteudo{max-width:none;padding:0}
+  .artigo{max-width:none;box-shadow:none;border-radius:0;padding:0;background:#fff!important;color:#000!important}
+  .artigo .subtitulo,.meta{color:#333!important}
+  a{color:#000!important}
+}
