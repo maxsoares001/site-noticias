@@ -8,7 +8,16 @@
 <button class="tema" id="botao-tema">🌙 Escuro</button></header>
 <nav class="menu"><a class="" href="index.html">Início</a><a class="" href="noticias.html">Notícias</a><a class="" href="tecnologia.html">Tecnologia</a><a class="" href="filmes.html">Filmes</a></nav>
 <main class="conteudo"><h1 class="titulo-pagina">Contato</h1><p>Envie sua sugestão, pauta ou correção.</p>
-<form class="contato" onsubmit="event.preventDefault();alert('Mensagem registrada. Obrigado!')"><input required placeholder="Seu nome"><input required type="email" placeholder="Seu e-mail"><input placeholder="Assunto"><textarea required rows="6" placeholder="Sua mensagem"></textarea><button>Enviar</button></form></main>
+<form class="contato" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="fd4a98c8-1d42-4dc4-9625-34566d5637d5">
+<input type="hidden" name="subject" value="Nova mensagem pelo site Upandoinfo">
+<input type="hidden" name="from_name" value="Upandoinfo">
+<input required name="nome" placeholder="Seu nome">
+<input required type="email" name="email" placeholder="Seu e-mail">
+<input name="assunto" placeholder="Assunto">
+<textarea required name="mensagem" rows="6" placeholder="Sua mensagem"></textarea>
+<input type="checkbox" name="botcheck" style="display:none">
+<button>Enviar</button></form></main>
 <footer class="rodape"><div class="interno"><div><strong>Upandoinfo</strong><p>Informação rápida, direto ao ponto.</p></div>
 <div><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="contato.html">Contato</a></div></div></footer>
 </body></html>
