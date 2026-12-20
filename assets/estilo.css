@@ -1,6 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 :root{--bg:#f4f6f5;--surface:#fff;--text:#17211c;--muted:#5d6b63;--brand:#0b7a4b;--brand2:#075c38;--accent:#ffb703;--border:#dde5df;--shadow:0 4px 18px rgba(0,0,0,.07)}
 html[data-theme="dark"]{--bg:#0e1512;--surface:#17211c;--text:#eef4f0;--muted:#a7b5ac;--brand:#19a866;--brand2:#0b7a4b;--border:#26362d;--shadow:0 4px 18px rgba(0,0,0,.35)}
-*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text)}
+*{box-sizing:border-box}body{margin:0;font-family:"Inter",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text)}
 a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
 .topo{background:var(--brand2);color:#fff;font-size:13px;padding:7px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
 .cabecalho{background:var(--surface);border-bottom:3px solid var(--brand);padding:18px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
@@ -29,3 +30,10 @@ h1.titulo-pagina{border-left:6px solid var(--brand);padding-left:14px}
 .meta{color:var(--muted);font-size:14px}
 form.contato{display:grid;gap:12px;max-width:640px}form.contato input,form.contato textarea{padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
 form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;border-radius:8px;font-weight:700;cursor:pointer}
+
+.artigo h1{font-size:44px;line-height:1.12;font-weight:800;letter-spacing:-1.5px;margin:14px 0}
+@media(max-width:640px){.artigo h1{font-size:32px}.artigo{padding:20px}}
+.artigo .subtitulo{font-size:20px;color:var(--muted);line-height:1.45}
+.artigo p{font-size:18px}
+.card h2,.card h3{font-weight:800;letter-spacing:-.5px;line-height:1.2}
+.logo{font-weight:900}
