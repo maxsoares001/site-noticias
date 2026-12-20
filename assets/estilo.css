@@ -37,3 +37,5 @@ form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;bor
 .artigo p{font-size:18px}
 .card h2,.card h3{font-weight:800;letter-spacing:-.5px;line-height:1.2}
 .logo{font-weight:900}
+
+.anuncio{margin:22px auto;text-align:center;min-height:0}.anuncio:empty{display:none}
