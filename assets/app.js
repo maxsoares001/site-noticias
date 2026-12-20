@@ -17,3 +17,11 @@ async function carregarNoticias(categoria){
  return lista.filter(n=>(!categoria||n.categoria===categoria)&&(!termo||(n.titulo+' '+n.resumo).toLowerCase().includes(termo)));
 }
 function cartao(n,base=''){return `<article class="card"><a href="${base}${n.url}"><img src="${n.imagem}" alt=""><div class="texto"><span class="etiqueta">${n.categoria}</span><h3>${n.titulo}</h3><p>${n.resumo}</p><span class="meta">${n.data}</span></div></a></article>`}
+
+document.addEventListener('DOMContentLoaded',()=>{
+ const chave='reacao-'+location.pathname;const salva=localStorage.getItem(chave);
+ document.querySelectorAll('.reacoes button').forEach(b=>{
+  if(b.dataset.reacao===salva)b.classList.add('escolhido');
+  b.onclick=()=>{document.querySelectorAll('.reacoes button').forEach(x=>x.classList.remove('escolhido'));b.classList.add('escolhido');localStorage.setItem(chave,b.dataset.reacao)};
+ });
+});
