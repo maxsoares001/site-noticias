@@ -1,38 +1,13 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Site de Notícias 2</title>
-  <meta name="description" content="Notícias atualizadas ao longo do dia.">
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f6f8; color: #17202a; }
-    header { background: #0b6e4f; color: #fff; padding: 28px 20px; }
-    header h1 { margin: 0 0 6px; font-size: 32px; }
-    header p { margin: 0; opacity: .92; }
-    main { max-width: 960px; margin: 0 auto; padding: 24px 20px 40px; }
-    .card { background: #fff; border-radius: 14px; padding: 22px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
-    .tag { display: inline-block; background: #e7f4ef; color: #0b6e4f; font-weight: bold; padding: 4px 10px; border-radius: 999px; font-size: 13px; }
-    h2 { margin: 14px 0 8px; }
-    p { line-height: 1.55; }
-    footer { text-align: center; color: #66727e; padding: 20px; font-size: 14px; }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>Site de Notícias</h1>
-    <p>Informação rápida, direto ao ponto.</p>
-  </header>
-
-  <main>
-    <article class="card">
-      <span class="tag">Em breve</span>
-      <h2>Nosso site está no ar</h2>
-      <p>Esta é a primeira página do projeto. Em breve, as notícias serão publicadas aqui automaticamente.</p>
-    </article>
-  </main>
-
-  <footer>Site de Notícias</footer>
-</body>
-</html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Início | Upandoinfo</title><meta name="description" content="Upandoinfo: notícias, tecnologia e filmes em português.">
+<link rel="stylesheet" href="assets/estilo.css"><script src="assets/app.js"></script></head>
+<body data-base="">
+<div class="topo"><span id="data-hoje"></span><span>Notícias, tecnologia e filmes</span></div>
+<header class="cabecalho"><a class="logo" href="index.html">Upando<span>info</span></a>
+<form class="busca" id="form-busca"><input id="campo-busca" type="search" placeholder="Buscar notícias..."><button aria-label="Buscar">🔍</button></form>
+<button class="tema" id="botao-tema">🌙 Escuro</button></header>
+<nav class="menu"><a class="ativo" href="index.html">Início</a><a class="" href="noticias.html">Notícias</a><a class="" href="tecnologia.html">Tecnologia</a><a class="" href="filmes.html">Filmes</a><a class="" href="contato.html">Contato</a></nav>
+<main class="conteudo"><section class="destaque"><div id="principal"></div><div class="mini" id="laterais"></div></section><h1 class="titulo-pagina">Últimas notícias</h1><section class="grade" id="grade"></section></main>
+<footer class="rodape"><div class="interno"><div><strong>Upandoinfo</strong><p>Informação rápida, direto ao ponto.</p></div>
+<div><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="contato.html">Contato</a></div></div></footer>
+<script>carregarNoticias().then(n=>{document.getElementById('principal').innerHTML=cartao(n[0]);document.getElementById('laterais').innerHTML=n.slice(1,4).map(x=>`<article class="card"><a href="${x.url}"><img src="${x.imagem}"><div><span class="etiqueta">${x.categoria}</span><h4>${x.titulo}</h4></div></a></article>`).join('');document.getElementById('grade').innerHTML=n.map(x=>cartao(x)).join('')})</script></body></html>

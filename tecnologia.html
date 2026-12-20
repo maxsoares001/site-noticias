@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tecnologia | Upandoinfo</title><meta name="description" content="Upandoinfo: notícias, tecnologia e filmes em português.">
+<link rel="stylesheet" href="assets/estilo.css"><script src="assets/app.js"></script></head>
+<body data-base="">
+<div class="topo"><span id="data-hoje"></span><span>Notícias, tecnologia e filmes</span></div>
+<header class="cabecalho"><a class="logo" href="index.html">Upando<span>info</span></a>
+<form class="busca" id="form-busca"><input id="campo-busca" type="search" placeholder="Buscar notícias..."><button aria-label="Buscar">🔍</button></form>
+<button class="tema" id="botao-tema">🌙 Escuro</button></header>
+<nav class="menu"><a class="" href="index.html">Início</a><a class="" href="noticias.html">Notícias</a><a class="ativo" href="tecnologia.html">Tecnologia</a><a class="" href="filmes.html">Filmes</a><a class="" href="contato.html">Contato</a></nav>
+<main class="conteudo"><h1 class="titulo-pagina">Tecnologia</h1><section class="grade" id="grade"></section></main>
+<footer class="rodape"><div class="interno"><div><strong>Upandoinfo</strong><p>Informação rápida, direto ao ponto.</p></div>
+<div><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="contato.html">Contato</a></div></div></footer>
+<script>carregarNoticias("Tecnologia").then(n=>document.getElementById('grade').innerHTML=n.length?n.map(x=>cartao(x)).join(''):'<p>Nenhuma notícia encontrada.</p>')</script></body></html>
