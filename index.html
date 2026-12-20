@@ -7,7 +7,7 @@
 <form class="busca" id="form-busca"><input id="campo-busca" type="search" placeholder="Buscar notícias..."><button aria-label="Buscar">🔍</button></form>
 <button class="tema" id="botao-tema">🌙 Escuro</button></header>
 <nav class="menu"><a class="ativo" href="index.html">Início</a><a class="" href="noticias.html">Notícias</a><a class="" href="tecnologia.html">Tecnologia</a><a class="" href="filmes.html">Filmes</a></nav>
-<main class="conteudo"><section class="destaque"><div id="principal"></div><div class="mini" id="laterais"></div></section><h1 class="titulo-pagina">Últimas notícias</h1><section class="grade" id="grade"></section></main>
+<main class="conteudo"><section class="destaque"><div id="principal"></div><div class="mini" id="laterais"></div></section><!-- ESPAÇO DE ANÚNCIO: cole aqui o código do AdSense/rede de anúncios --><div class="anuncio" data-anuncio="topo"></div><h1 class="titulo-pagina">Últimas notícias</h1><section class="grade" id="grade"></section></main>
 <footer class="rodape"><div class="interno"><div><strong>Upandoinfo</strong><p>Informação rápida, direto ao ponto.</p></div>
 <div><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="contato.html">Contato</a></div></div></footer>
 <script>carregarNoticias().then(n=>{document.getElementById('principal').innerHTML=cartao(n[0]);document.getElementById('laterais').innerHTML=n.slice(1,4).map(x=>`<article class="card"><a href="${x.url}"><img src="${x.imagem}"><div><span class="etiqueta">${x.categoria}</span><h4>${x.titulo}</h4></div></a></article>`).join('');document.getElementById('grade').innerHTML=n.map(x=>cartao(x)).join('')})</script></body></html>
