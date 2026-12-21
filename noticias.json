@@ -2,6 +2,14 @@
   {
     "categoria": "Notícias",
     "data": "21/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/a-postagem-de-testes-2-o-ajuste-1.png",
+    "resumo": "testanasdasdasdasdasdasdasdasd asdasdasdasdasdasdasdasd",
+    "titulo": "A postagem de testes 2 o ajuste",
+    "url": "noticias/a-postagem-de-testes-2-o-ajuste.html"
+  },
+  {
+    "categoria": "Notícias",
+    "data": "21/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/a-postagem-primeira-1.png",
     "resumo": "asdasdasdasdasdfsdfs sdfsdfsdfsdfsdfsdfsdf",
     "titulo": "A postagem primeira",
