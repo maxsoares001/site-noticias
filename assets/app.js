@@ -103,3 +103,64 @@ document.addEventListener('DOMContentLoaded', () => {
   if (meta) meta.after(barra); else artigo.querySelector('h1').after(barra);
   barra.querySelector('.imprimir').onclick = () => window.print();
 });
+
+// ===== Acessibilidade: VLibras (Libras, gratuito do governo) =====
+document.addEventListener('DOMContentLoaded', () => {
+  const s = document.createElement('script');
+  s.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
+  s.onload = () => { try { new window.VLibras.Widget({ rootPath: 'https://vlibras.gov.br/app', avatar: 'icaro', position: 'R' }); } catch (e) {} };
+  document.body.appendChild(s);
+});
+
+// ===== Ouvir a notícia: narração com a voz do navegador =====
+document.addEventListener('DOMContentLoaded', () => {
+  const artigo = document.querySelector('.artigo');
+  if (!artigo || !artigo.querySelector('h1') || !('speechSynthesis' in window)) return;
+  const barra = document.createElement('div');
+  barra.className = 'player-audio';
+  barra.innerHTML = '<button type="button" class="audio-play">▶ Ouvir a notícia</button>' +
+    '<button type="button" class="audio-parar" hidden>⏹ Parar</button>' +
+    '<label>Voz: <select class="audio-voz"><option value="feminina">Feminina</option><option value="masculina">Masculina</option></select></label>';
+  const compartilhar = artigo.querySelector('.barra-compartilhar');
+  if (compartilhar) compartilhar.after(barra);
+  else { const meta = artigo.querySelector('.meta'); if (meta) meta.after(barra); else artigo.querySelector('h1').after(barra); }
+  const btnPlay = barra.querySelector('.audio-play');
+  const btnParar = barra.querySelector('.audio-parar');
+  const selVoz = barra.querySelector('.audio-voz');
+  selVoz.value = localStorage.getItem('upandoinfo-voz') || 'feminina';
+  const nomesFem = ['maria', 'francisca', 'luciana', 'camila', 'fernanda', 'vitoria', 'vitória', 'google português', 'female', 'feminina'];
+  const nomesMasc = ['daniel', 'antonio', 'antônio', 'felipe', 'ricardo', 'jorge', 'male', 'masculina'];
+  const escolherVoz = () => {
+    const vozes = speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith('pt'));
+    if (!vozes.length) return null;
+    const nomes = selVoz.value === 'masculina' ? nomesMasc : nomesFem;
+    return vozes.find(v => nomes.some(n => v.name.toLowerCase().includes(n))) || vozes[0];
+  };
+  const textos = () => {
+    const partes = [artigo.querySelector('h1').textContent.trim()];
+    artigo.querySelectorAll(':scope > p').forEach(p => { if (!p.classList.contains('meta')) partes.push(p.textContent.trim()); });
+    return partes.filter(Boolean).join('. ').match(/[^.!?]+[.!?]+|\S[^.!?]*$/g) || [];
+  };
+  let tocando = false;
+  const parar = () => { speechSynthesis.cancel(); tocando = false; btnPlay.textContent = '▶ Ouvir a notícia'; btnParar.hidden = true; };
+  btnParar.onclick = parar;
+  selVoz.onchange = () => { localStorage.setItem('upandoinfo-voz', selVoz.value); if (tocando) parar(); };
+  btnPlay.onclick = () => {
+    if (tocando && speechSynthesis.speaking && !speechSynthesis.paused) { speechSynthesis.pause(); btnPlay.textContent = '▶ Continuar'; return; }
+    if (tocando && speechSynthesis.paused) { speechSynthesis.resume(); btnPlay.textContent = '⏸ Pausar'; return; }
+    parar();
+    const voz = escolherVoz();
+    const frases = textos();
+    frases.forEach((frase, i) => {
+      const u = new SpeechSynthesisUtterance(frase.trim());
+      u.lang = 'pt-BR'; u.rate = 1;
+      if (voz) u.voice = voz;
+      if (i === frases.length - 1) u.onend = parar;
+      speechSynthesis.speak(u);
+    });
+    tocando = true;
+    btnPlay.textContent = '⏸ Pausar';
+    btnParar.hidden = false;
+  };
+  window.addEventListener('beforeunload', () => speechSynthesis.cancel());
+});

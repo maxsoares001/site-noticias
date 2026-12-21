@@ -62,5 +62,8 @@ form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;bor
   .artigo .subtitulo,.meta{color:#333!important}
   a{color:#000!important}
 }
-
-.artigo figure{margin:0}.artigo figcaption{font-size:.85rem;color:#777;text-align:center;margin:6px 0 18px}
+.player-audio{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0;padding:12px;border:1px solid var(--border);border-radius:12px}
+.player-audio button{background:var(--brand);color:#fff;border:0;padding:10px 16px;border-radius:999px;font-weight:700;cursor:pointer}
+.player-audio .audio-parar{background:transparent;color:var(--text);border:1px solid var(--border)}
+.player-audio select{padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
+@media print{.player-audio{display:none!important}}
