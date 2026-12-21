@@ -3,11 +3,11 @@
 <link rel="stylesheet" href="assets/estilo.css"><script src="assets/app.js"></script></head>
 <body data-base="">
 <div class="topo"><span id="data-hoje"></span><span>Notícias, tecnologia e filmes</span></div>
-<header class="cabecalho"><a class="logo" href="index.html">Upando<span>info</span></a>
+<header class="cabecalho"><a class="logo" href="index.html"><img class="logo-claro" src="assets/logo-claro.png" alt="Upandoinfo"><img class="logo-escuro" src="assets/logo-escuro.png" alt="Upandoinfo"></a>
 <form class="busca" id="form-busca"><input id="campo-busca" type="search" placeholder="Buscar notícias..."><button aria-label="Buscar">🔍</button></form>
 <button class="tema" id="botao-tema">🌙 Escuro</button></header>
 <nav class="menu"><a class="" href="index.html">Início</a><a class="" href="noticias.html">Notícias</a><a class="" href="tecnologia.html">Tecnologia</a><a class="ativo" href="filmes.html">Filmes</a></nav>
-<main class="conteudo"><h1 class="titulo-pagina">Filmes</h1><section class="grade" id="grade"></section></main>
+<main class="conteudo"><h1 class="titulo-pagina">Filmes</h1><!-- ESPAÇO DE ANÚNCIO: cole aqui o código do AdSense/rede de anúncios --><div class="anuncio" data-anuncio="categoria"></div><section class="grade" id="grade"></section></main>
 <footer class="rodape"><div class="interno"><div><strong>Upandoinfo</strong><p>Informação rápida, direto ao ponto.</p></div>
 <div><a href="termos.html">Termos de Serviço</a><a href="privacidade.html">Política de Privacidade</a><a href="contato.html">Contato</a></div></div></footer>
 <script>carregarNoticias("Filmes").then(n=>document.getElementById('grade').innerHTML=n.length?n.map(x=>cartao(x)).join(''):'<p>Nenhuma notícia encontrada.</p>')</script></body></html>
