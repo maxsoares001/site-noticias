@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // ===== Ouvir a notícia: narração com a voz do navegador =====
 document.addEventListener('DOMContentLoaded', () => {
   const artigo = document.querySelector('.artigo');
-  if (!artigo || !artigo.querySelector('h1') || !('speechSynthesis' in window)) return;
+  if (!artigo || !artigo.querySelector('h1') || !('speechSynthesis' in window) || artigo.querySelector('audio')) return;
   const barra = document.createElement('div');
   barra.className = 'player-audio';
   barra.innerHTML = '<button type="button" class="audio-play">▶ Ouvir a notícia</button>' +
