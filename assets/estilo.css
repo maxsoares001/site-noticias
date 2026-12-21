@@ -67,3 +67,8 @@ form.contato button{background:var(--brand);color:#fff;border:0;padding:13px;bor
 .player-audio .audio-parar{background:transparent;color:var(--text);border:1px solid var(--border)}
 .player-audio select{padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text)}
 @media print{.player-audio{display:none!important}}
+.logo img{height:52px;width:auto}
+.logo .logo-escuro{display:none}
+html[data-theme="dark"] .logo .logo-claro{display:none}
+html[data-theme="dark"] .logo .logo-escuro{display:block}
+@media(max-width:640px){.logo img{height:40px}}
