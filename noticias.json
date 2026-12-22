@@ -2,6 +2,14 @@
   {
     "categoria": "Notícias",
     "data": "22/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/openai-encerra-teste-apos-ias-criarem-mundo-virtual-e-casame-1.jpg",
+    "resumo": "",
+    "titulo": "OpenAI encerra teste após IAs criarem mundo virtual e casamento",
+    "url": "noticias/openai-encerra-teste-apos-ias-criarem-mundo-virtual-e-casame.html"
+  },
+  {
+    "categoria": "Notícias",
+    "data": "22/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/apple-consegue-reduzir-indenizacao-de-patente-para-apenas-r--1.jpg",
     "resumo": "Após contestação judicial, juíza federal reduziu valor milionário que a Apple pagaria por violação de patente de redes 3G. A Apple obteve uma vitória ",
     "titulo": "Apple consegue reduzir indenização de patente para apenas R$ 11",
