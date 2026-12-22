@@ -22,13 +22,5 @@
     "resumo": "Seu novo portal de notícias, tecnologia e filmes, atualizado ao longo do dia.",
     "titulo": "Bem-vindo ao Upandoinfo",
     "url": "noticias/bem-vindo-ao-upandoinfo.html"
-  },
-  {
-    "categoria": "Tecnologia",
-    "data": "20/12/2026",
-    "imagem": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=900",
-    "resumo": "Ferramentas simples e automação para ganhar tempo sem complicação.",
-    "titulo": "Tecnologia que facilita o dia a dia",
-    "url": "noticias/tecnologia-que-facilita.html"
   }
 ]
