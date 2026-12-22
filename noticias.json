@@ -1,5 +1,13 @@
 [
   {
+    "categoria": "Tecnologia",
+    "data": "22/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/aplicativos-de-mensagens-alertam-donos-de-iphones-1.jpg",
+    "resumo": "Aplicativos de mensagens alertam donos de iPhones com sistemas desatualizados sobre uma falha crítica de segurança no iOS que pode expor dados. Usuári",
+    "titulo": "Aplicativos de mensagens alertam donos de iPhones",
+    "url": "noticias/aplicativos-de-mensagens-alertam-donos-de-iphones.html"
+  },
+  {
     "categoria": "Notícias",
     "data": "22/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/spacex-realiza-com-sucesso-o-16-voo-de-testes-da-starship-1.png",
