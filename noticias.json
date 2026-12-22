@@ -17,22 +17,6 @@
   },
   {
     "categoria": "Notícias",
-    "data": "21/12/2026",
-    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/a-postagem-de-testes-2-o-ajuste-1.png",
-    "resumo": "testanasdasdasdasdasdasdasdasd asdasdasdasdasdasdasdasd",
-    "titulo": "A postagem de testes 2 o ajuste",
-    "url": "noticias/a-postagem-de-testes-2-o-ajuste.html"
-  },
-  {
-    "categoria": "Notícias",
-    "data": "21/12/2026",
-    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/a-postagem-primeira-1.png",
-    "resumo": "asdasdasdasdasdfsdfs sdfsdfsdfsdfsdfsdfsdf",
-    "titulo": "A postagem primeira",
-    "url": "noticias/a-postagem-primeira.html"
-  },
-  {
-    "categoria": "Notícias",
     "data": "20/12/2026",
     "imagem": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=900",
     "resumo": "Seu novo portal de notícias, tecnologia e filmes, atualizado ao longo do dia.",
@@ -47,12 +31,4 @@
     "titulo": "Tecnologia que facilita o dia a dia",
     "url": "noticias/tecnologia-que-facilita.html"
   },
-  {
-    "categoria": "Filmes",
-    "data": "20/12/2026",
-    "imagem": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900",
-    "resumo": "Sugestões de filmes e séries para relaxar sem perder tempo escolhendo.",
-    "titulo": "O que assistir no fim de semana",
-    "url": "noticias/o-que-assistir.html"
-  }
 ]
