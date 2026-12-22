@@ -1,5 +1,13 @@
 [
   {
+    "categoria": "Notícias",
+    "data": "22/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/spacex-realiza-com-sucesso-o-16-voo-de-testes-da-starship-1.png",
+    "resumo": "A SpaceX realizou com sucesso o décimo sexto voo de testes do maior foguete do mundo a partir de Boca Chica, no Texas, alcançando um marco importante ",
+    "titulo": "SpaceX realiza com sucesso o 16º voo de testes da Starship",
+    "url": "noticias/spacex-realiza-com-sucesso-o-16-voo-de-testes-da-starship.html"
+  },
+  {
     "categoria": "Tecnologia",
     "data": "21/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/whatsapp-e-telegram-emitem-alerta-urgente-para-atualizacao-d-1.jpg",
