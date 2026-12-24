@@ -17,7 +17,7 @@ async function carregarNoticias(categoria){
  const termo=new URLSearchParams(location.search).get('busca')?.toLowerCase();
  return lista.filter(n=>(!categoria||n.categoria===categoria||n.categoria2===categoria)&&(!termo||(n.titulo+' '+n.resumo).toLowerCase().includes(termo)));
 }
-function cartao(n,base=''){return `<article class="card"><a href="${base}${n.url}"><img src="${n.imagem}" alt=""><div class="texto"><span class="etiqueta">${n.categoria}</span><h3>${n.titulo}</h3><p>${n.resumo}</p><span class="meta">${n.data}</span></div></a></article>`}
+function cartao(n,base=''){return `<article class="card"><a href="${base}${n.url}"><img src="${n.imagem}" alt=""><div class="texto"><span class="etiqueta">${n.categoria}</span>${n.categoria2&&n.categoria2!==n.categoria?' <span class="etiqueta">'+n.categoria2+'</span>':''}<h3>${n.titulo}</h3><p>${n.resumo}</p><span class="meta">${n.data}</span></div></a></article>`}
 
 
 // ===== Comentários e reações =====
