@@ -1,5 +1,14 @@
 [
   {
+    "categoria": "Notícias",
+    "categoria2": "Filmes",
+    "data": "24/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/artificial-filme-sobre-a-criacao-da-openai-e-do-chatgpt-estr-1.png",
+    "resumo": "Andrew Garfield vai interpretar Sam Altman, o chefão da OpenAI, em Artificial, novo filme do diretor Luca Guadagnino. A produção mostra os bastidores ",
+    "titulo": "Artificial: filme sobre a criação da OpenAI e do ChatGPT estreia no Brasil em janeiro de 2027",
+    "url": "noticias/artificial-filme-sobre-a-criacao-da-openai-e-do-chatgpt-estr.html"
+  },
+  {
     "categoria": "Filmes",
     "data": "24/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/marvel-atualiza-perfis-no-instagram-e-da-pistas-sobre-guerra-1.jpg",
