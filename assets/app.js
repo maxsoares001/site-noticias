@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 async function carregarNoticias(categoria){
  const base=document.body.dataset.base||'';
- const lista=await (await fetch(base+'noticias.json')).json();
+ let lista=[];try{lista=await (await fetch(base+'noticias.json')).json()}catch(e){try{const txt=await (await fetch(base+'noticias.json')).text();lista=JSON.parse(txt.replace(/,\s*([\]}])/g,'$1'))}catch(e2){lista=[]}}
  const termo=new URLSearchParams(location.search).get('busca')?.toLowerCase();
- return lista.filter(n=>(!categoria||n.categoria===categoria)&&(!termo||(n.titulo+' '+n.resumo).toLowerCase().includes(termo)));
+ return lista.filter(n=>(!categoria||n.categoria===categoria||n.categoria2===categoria)&&(!termo||(n.titulo+' '+n.resumo).toLowerCase().includes(termo)));
 }
 function cartao(n,base=''){return `<article class="card"><a href="${base}${n.url}"><img src="${n.imagem}" alt=""><div class="texto"><span class="etiqueta">${n.categoria}</span><h3>${n.titulo}</h3><p>${n.resumo}</p><span class="meta">${n.data}</span></div></a></article>`}
 
