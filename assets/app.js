@@ -77,8 +77,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   const base = document.body.dataset.base || '';
   try {
     const lista = await (await fetch(base + 'noticias.json')).json();
-    const atual = location.pathname.split('/').pop();
-    const outras = lista.filter(n => !n.url.endsWith(atual)).slice(0, 3);
+    const atual = decodeURIComponent(location.pathname.split('/').pop() || '');
+    const outras = lista.filter(n => decodeURIComponent(String(n.url || '').split('/').pop()) !== atual).slice(0, 3);
     caixa.innerHTML = outras.map(n => cartao(n, base)).join('');
   } catch (e) {}
 });
