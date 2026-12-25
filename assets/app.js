@@ -78,7 +78,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   try {
     const lista = await (await fetch(base + 'noticias.json')).json();
     const atual = decodeURIComponent(location.pathname.split('/').pop() || '');
-    const outras = lista.filter(n => decodeURIComponent(String(n.url || '').split('/').pop()) !== atual).slice(0, 3);
+    const catsAtual = [...document.querySelectorAll('.artigo .etiqueta')].map(e => e.textContent.trim());
+    const semAtual = lista.filter(n => decodeURIComponent(String(n.url || '').split('/').pop()) !== atual);
+    const mesmas = semAtual.filter(n => catsAtual.includes(n.categoria) || catsAtual.includes(n.categoria2));
+    const resto = semAtual.filter(n => !mesmas.includes(n));
+    const outras = [...mesmas, ...resto].slice(0, 3);
     caixa.innerHTML = outras.map(n => cartao(n, base)).join('');
   } catch (e) {}
 });
