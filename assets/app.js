@@ -77,9 +77,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   const base = document.body.dataset.base || '';
   try {
     const lista = await (await fetch(base + 'noticias.json')).json();
-    const atual = decodeURIComponent(location.pathname.split('/').pop() || '');
+    const atual = decodeURIComponent(location.pathname.split('/').pop() || '').replace(/\.html$/,'');
     const catsAtual = [...document.querySelectorAll('.artigo .etiqueta')].map(e => e.textContent.trim());
-    const semAtual = lista.filter(n => decodeURIComponent(String(n.url || '').split('/').pop()) !== atual);
+    const semAtual = lista.filter(n => decodeURIComponent(String(n.url || '').split('/').pop()).replace(/\.html$/,'') !== atual);
     const mesmas = semAtual.filter(n => catsAtual.includes(n.categoria) || catsAtual.includes(n.categoria2));
     const resto = semAtual.filter(n => !mesmas.includes(n));
     const outras = [...mesmas, ...resto].slice(0, 3);
