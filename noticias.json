@@ -1,6 +1,15 @@
 [
   {
     "categoria": "Notícias",
+    "categoria2": "",
+    "data": "26/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/projeto-na-camara-quer-tirar-de-circulacao-as-notas-de-r-50--1.jpg",
+    "resumo": "As notas de R$ 50, R$ 100 e R$ 200 podem deixar de circular no Brasil. Um projeto de lei apresentado na Câmara dos Deputados propõe a retirada gradual",
+    "titulo": "Projeto na Câmara quer tirar de circulação as notas de R$ 50, R$ 100 e R$ 200",
+    "url": "noticias/projeto-na-camara-quer-tirar-de-circulacao-as-notas-de-r-50-.html"
+  },
+  {
+    "categoria": "Notícias",
     "categoria2": "Tecnologia",
     "data": "26/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/presidente-da-microsoft-alerta-ataque-com-ia-pode-atingir-ag-1.png",
