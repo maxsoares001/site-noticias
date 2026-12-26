@@ -1,5 +1,14 @@
 [
   {
+    "categoria": "Notícias",
+    "categoria2": "Filmes",
+    "data": "26/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/o-assalto-denzel-washington-e-robert-pattinson-planejam-roub-1.png",
+    "resumo": "Denzel Washington e Robert Pattinson vão se unir em um dos filmes mais aguardados da Netflix para o começo de 2027. O Assalto, suspense criminal dirig",
+    "titulo": "O Assalto: Denzel Washington e Robert Pattinson planejam roubar banco em novo filme da Netflix",
+    "url": "noticias/o-assalto-denzel-washington-e-robert-pattinson-planejam-roub.html"
+  },
+  {
     "categoria": "Filmes",
     "categoria2": "",
     "data": "25/12/2026",
