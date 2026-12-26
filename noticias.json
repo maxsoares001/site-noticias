@@ -1,6 +1,15 @@
 [
   {
     "categoria": "Notícias",
+    "categoria2": "Tecnologia",
+    "data": "26/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/presidente-da-microsoft-alerta-ataque-com-ia-pode-atingir-ag-1.png",
+    "resumo": "O presidente da Microsoft, Brad Smith, fez um alerta que chamou a atenção do mundo da tecnologia: um incidente cibernético ligado à inteligência artif",
+    "titulo": "Presidente da Microsoft alerta: ataque com IA pode atingir água, energia e alimentos em até 60 dias",
+    "url": "noticias/presidente-da-microsoft-alerta-ataque-com-ia-pode-atingir-ag.html"
+  },
+  {
+    "categoria": "Notícias",
     "categoria2": "Filmes",
     "data": "26/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/a-lenda-de-zelda-ganha-trailer-oficial-e-estreia-nos-cinemas-1.png",
