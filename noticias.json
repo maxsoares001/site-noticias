@@ -2,6 +2,23 @@
   {
     "categoria": "Filmes",
     "categoria2": "Notícias",
+    "tags": [
+      "Tudo Menos Fantasmas",
+      "Curry Barker",
+      "Universal Pictures",
+      "terror",
+      "comédia de terror",
+      "Obsessão"
+    ],
+    "data": "28/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/tudo-menos-fantasmas-novo-filme-do-diretor-de-obsessao-ganha-1.png",
+    "resumo": "Depois do sucesso estrondoso de Obsessão, o diretor Curry Barker está de volta com um novo filme de terror — mas desta vez com uma boa dose de comédia",
+    "titulo": "Tudo Menos Fantasmas: novo filme do diretor de Obsessão ganha trailer e data de estreia",
+    "url": "noticias/tudo-menos-fantasmas-novo-filme-do-diretor-de-obsessao-ganha.html"
+  },
+  {
+    "categoria": "Filmes",
+    "categoria2": "Notícias",
     "data": "27/12/2026",
     "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/jason-esta-de-volta-novo-filme-de-sexta-feira-13-ganha-prime-1.png",
     "resumo": "Após quase 18 anos longe dos cinemas, o assassino da máscara de hóquei retorna em 13 de agosto de 2027, uma sexta-feira 13.",
