@@ -1,5 +1,21 @@
 [
   {
+    "categoria": "Notícias",
+    "categoria2": "",
+    "tags": [
+      "notas de 50 100 200",
+      "Paulo Teixeira",
+      "Câmara dos Deputados",
+      "Banco Central",
+      "dinheiro em espécie"
+    ],
+    "data": "28/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/deputado-recua-e-desiste-de-projeto-que-acabaria-com-notas-d-1.jpg",
+    "resumo": "Durou pouco a proposta de tirar de circulação as notas de R$ 50, R$ 100 e R$ 200. O deputado federal Paulo Teixeira (PT-SP), autor do Projeto de Lei 6",
+    "titulo": "Deputado recua e desiste de projeto que acabaria com notas de R$ 50, R$ 100 e R$ 200",
+    "url": "noticias/deputado-recua-e-desiste-de-projeto-que-acabaria-com-notas-d.html"
+  },
+  {
     "categoria": "Filmes",
     "categoria2": "Notícias",
     "tags": [
