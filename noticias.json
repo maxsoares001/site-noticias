@@ -1,5 +1,22 @@
 [
   {
+    "categoria": "Filmes",
+    "categoria2": "Notícias",
+    "tags": [
+      "Filhos de Sangue e Osso",
+      "Paramount Pictures",
+      "Viola Davis",
+      "Idris Elba",
+      "fantasia",
+      "Tomi Adeyemi"
+    ],
+    "data": "28/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/filhos-de-sangue-e-osso-fantasia-epica-com-viola-davis-e-idr-1.png",
+    "resumo": "A rebelião começa em Orïsha. Filhos de Sangue e Osso, uma das fantasias mais aguardadas de 2027, ganhou trailer oficial dublado da Paramount Pictures ",
+    "titulo": "Filhos de Sangue e Osso: fantasia épica com Viola Davis e Idris Elba estreia em 14 de janeiro",
+    "url": "noticias/filhos-de-sangue-e-osso-fantasia-epica-com-viola-davis-e-idr.html"
+  },
+  {
     "categoria": "Notícias",
     "categoria2": "",
     "tags": [
