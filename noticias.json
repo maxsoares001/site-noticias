@@ -1,5 +1,22 @@
 [
   {
+    "categoria": "Tecnologia",
+    "categoria2": "Notícias",
+    "tags": [
+      "criptografia",
+      "inteligência artificial",
+      "computação quântica",
+      "cibersegurança",
+      "Anthropic",
+      "RSA"
+    ],
+    "data": "29/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/ia-quebrou-a-criptografia-entenda-o-alerta-que-fez-gigantes--1.jpg",
+    "resumo": "Senhas bancárias, mensagens de WhatsApp, carteiras de criptomoedas e praticamente tudo que trafega protegido na internet dependem de criptografia: uma",
+    "titulo": "IA quebrou a criptografia? Entenda o alerta que fez gigantes da tecnologia e a NSA pedirem pressa",
+    "url": "noticias/ia-quebrou-a-criptografia-entenda-o-alerta-que-fez-gigantes-.html"
+  },
+  {
     "categoria": "Notícias",
     "categoria2": "Tecnologia",
     "tags": [
