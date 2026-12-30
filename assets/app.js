@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!document.getElementById('newsletter')) {
     const sec = document.createElement('section');
     sec.className = 'newsletter-box'; sec.id = 'newsletter';
-    sec.innerHTML = '<iframe width="540" height="500" src="https://a6c6c993.sibforms.com/v2/serve/MUIFAM2_YP6w8yp9ekw6Pu9JBJ4q8aXjMz56smJOfiqPvuV9dHXkkJ4frcgVbnt1JQ22O3GIhgIiKjDJDcT7baE1q_UMfL4K6tCsa8afiS_m1lnpEdhBNK5kYonuKXxV6Z2dPBuPy75StieyOgli_lNTtk-clOmxbeyMjPoCa2pLYzWF-GU7pS1IO-z97I21z2hjCH-MDP1Rx6a3VQ==" frameborder="0" scrolling="no" allowfullscreen style="display:block;margin:0 auto;max-width:100%;border-radius:12px"></iframe>';
+    sec.innerHTML = '<iframe width="540" height="560" src="https://a6c6c993.sibforms.com/v2/serve/MUIFAM2_YP6w8yp9ekw6Pu9JBJ4q8aXjMz56smJOfiqPvuV9dHXkkJ4frcgVbnt1JQ22O3GIhgIiKjDJDcT7baE1q_UMfL4K6tCsa8afiS_m1lnpEdhBNK5kYonuKXxV6Z2dPBuPy75StieyOgli_lNTtk-clOmxbeyMjPoCa2pLYzWF-GU7pS1IO-z97I21z2hjCH-MDP1Rx6a3VQ==" frameborder="0" scrolling="no" allowfullscreen style="display:block;margin:0 auto;max-width:100%;border-radius:12px"></iframe>';
     const rodape = document.querySelector('.rodape');
     if (rodape) rodape.parentNode.insertBefore(sec, rodape);
   }
