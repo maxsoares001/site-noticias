@@ -88,3 +88,9 @@ html{scroll-behavior:smooth}
 
 .newsletter-box iframe{width:100%;height:560px}
 @media(max-width:640px){.newsletter-box iframe{height:640px}}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px) scale(1.015);box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.card>a{overflow:hidden;border-radius:10px}
+.card>a>img{transition:transform .35s ease}
+.card:hover>a>img{transform:scale(1.06)}
