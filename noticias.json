@@ -3,6 +3,23 @@
     "categoria": "Tecnologia",
     "categoria2": "Notícias",
     "tags": [
+      "computação quântica",
+      "Ciquanta",
+      "João Pessoa",
+      "Paraíba",
+      "CBPF",
+      "Unicamp"
+    ],
+    "data": "30/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/brasil-entra-na-era-quantica-primeiros-computadores-quantico-1.png",
+    "resumo": "O Brasil deu em 2026 o passo mais concreto de sua história na computação quântica. Em 16 de novembro, um contêiner escoltado saiu do Porto de Suape, e",
+    "titulo": "Brasil entra na era quântica: primeiros computadores quânticos da América Latina chegam a João Pessoa",
+    "url": "noticias/brasil-entra-na-era-quantica-primeiros-computadores-quantico.html"
+  },
+  {
+    "categoria": "Tecnologia",
+    "categoria2": "Notícias",
+    "tags": [
       "criptografia",
       "inteligência artificial",
       "computação quântica",
