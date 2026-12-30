@@ -80,3 +80,7 @@ html[data-theme="dark"] .logo .logo-escuro{display:block}
 .tags{margin:22px 0 6px}.tags a{display:inline-block;border:1px solid var(--brand);color:var(--brand);border-radius:999px;padding:3px 12px;margin:0 6px 8px 0;font-size:14px;font-weight:600;text-decoration:none}.tags a:hover{background:var(--brand);color:#fff}
 
 .newsletter-box{max-width:640px;margin:28px auto;padding:0 16px}
+
+.menu a.menu-newsletter{background:#16a34a;color:#fff;border-radius:999px;padding:4px 14px;font-weight:700}
+.menu a.menu-newsletter:hover{filter:brightness(1.1)}
+html{scroll-behavior:smooth}
