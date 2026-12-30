@@ -31,7 +31,42 @@ document.addEventListener('DOMContentLoaded', async () => {
   const escapar = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const rotulos = { gostei: '👍 Gostei', amei: '❤️ Amei', surpreso: '😮 Surpreso', triste: '😢 Triste', bravo: '😡 Bravo' };
   const mostrarReacoes = r => botoes.forEach(b => b.textContent = rotulos[b.dataset.reacao] + ' (' + (r[b.dataset.reacao] || 0) + ')');
-  const mostrarComentarios = cs => { if (lista) lista.innerHTML = cs.length ? cs.map(c => `<div class="comentario"><strong>${escapar(c.nome)}</strong> <small>${new Date(c.data).toLocaleString('pt-BR')}</small><p>${escapar(c.mensagem)}</p></div>`).join('') : '<p class="meta">Seja o primeiro a comentar.</p>'; };
+  let comentariosAtuais = [];
+  const emojisC = ['👍','❤️','😂','😮','😢'];
+  const htmlComentario = (c, nivel) => {
+    const filhos = comentariosAtuais.filter(x => x.pai && c.id && x.pai === c.id);
+    const reacoes = emojisC.map(e => `<button type="button" class="emoji-btn" data-id="${c.id || ''}" data-emoji="${e}">${e}${c.reacoes && c.reacoes[e] ? ' ' + c.reacoes[e] : ''}</button>`).join('');
+    return `<div class="comentario${nivel ? ' resposta' : ''}"><strong>${escapar(c.nome)}</strong> <small>${new Date(c.data).toLocaleString('pt-BR')}</small><p>${escapar(c.mensagem)}</p><div class="comentario-acoes">${reacoes}${c.id ? `<button type="button" class="responder-btn" data-id="${c.id}">Responder</button>` : ''}</div><div class="responder-area" id="resp-${c.id || ''}"></div>${filhos.map(f => htmlComentario(f, 1)).join('')}</div>`;
+  };
+  const mostrarComentarios = cs => {
+    comentariosAtuais = cs || [];
+    if (!lista) return;
+    const raizes = comentariosAtuais.filter(c => !c.pai);
+    lista.innerHTML = raizes.length ? raizes.map(c => htmlComentario(c, 0)).join('') : '<p class="meta">Seja o primeiro a comentar.</p>';
+    lista.querySelectorAll('.emoji-btn').forEach(b => b.onclick = async () => {
+      const chave = 'emoji-' + pagina + '-' + b.dataset.id;
+      if (localStorage.getItem(chave)) return;
+      localStorage.setItem(chave, b.dataset.emoji);
+      try {
+        const r = await (await fetch(API_COMENTARIOS + '/reagir-comentario?pagina=' + encodeURIComponent(pagina), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: b.dataset.id, emoji: b.dataset.emoji }) })).json();
+        if (r.comentarios) mostrarComentarios(r.comentarios);
+      } catch (e) { localStorage.removeItem(chave); }
+    });
+    lista.querySelectorAll('.responder-btn').forEach(b => b.onclick = () => {
+      const area = document.getElementById('resp-' + b.dataset.id);
+      if (!area || area.innerHTML) { if (area) area.innerHTML = ''; return; }
+      area.innerHTML = `<form class="form-resposta"><input required maxlength="60" placeholder="Seu nome" class="resp-nome"><textarea required maxlength="1000" rows="2" placeholder="Escreva sua resposta..." class="resp-msg"></textarea><button>Enviar resposta</button></form>`;
+      area.querySelector('form').onsubmit = async e => {
+        e.preventDefault();
+        const nome = area.querySelector('.resp-nome').value;
+        const mensagem = area.querySelector('.resp-msg').value;
+        try {
+          const r = await (await fetch(API_COMENTARIOS + '/comentar?pagina=' + encodeURIComponent(pagina), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ nome, mensagem, pai: b.dataset.id }) })).json();
+          if (r.comentarios) mostrarComentarios(r.comentarios);
+        } catch (err) {}
+      };
+    });
+  };
   if (API_COMENTARIOS.startsWith('COLE_')) { mostrarReacoes({}); if (lista) lista.innerHTML = '<p class="meta">Comentários serão ativados em breve.</p>'; const f0 = document.getElementById('form-comentario'); if (f0) f0.onsubmit = e => e.preventDefault(); return; }
   try {
     const dados = await (await fetch(API_COMENTARIOS + '/dados?pagina=' + encodeURIComponent(pagina))).json();
