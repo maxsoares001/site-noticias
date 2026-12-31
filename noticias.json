@@ -1,5 +1,22 @@
 [
   {
+    "categoria": "Notícias",
+    "categoria2": "",
+    "tags": [
+      "Ano Novo",
+      "2027",
+      "agradecimento",
+      "Upandoinfo",
+      "comunidade"
+    ],
+    "publicarEm": "2027-01-01T00:00:00-03:00",
+    "data": "31/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/feliz-2027-obrigado-por-fazer-parte-do-upandoinfo-1.jpg",
+    "resumo": "O ano está acabando, e antes de virar a página, a gente precisava parar e dizer uma coisa simples, mas que vem do coração: obrigado. Obrigado a você q",
+    "titulo": "Feliz 2027! Obrigado por fazer parte do Upandoinfo",
+    "url": "noticias/feliz-2027-obrigado-por-fazer-parte-do-upandoinfo.html"
+  },
+  {
     "categoria": "Tecnologia",
     "categoria2": "Notícias",
     "tags": [
