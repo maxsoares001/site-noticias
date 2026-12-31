@@ -3,6 +3,24 @@
     "categoria": "Tecnologia",
     "categoria2": "Notícias",
     "tags": [
+      "Google",
+      "Gemini",
+      "FBI",
+      "inteligência artificial",
+      "cibersegurança",
+      "hacker"
+    ],
+    "publicarEm": "2026-12-31T17:10:00-03:00",
+    "data": "31/12/2026",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/hacker-rouba-codigo-de-dois-modelos-de-ia-do-google-no-natal-1.jpg",
+    "resumo": "O FBI, a polícia federal dos Estados Unidos, investiga um ataque cibernético que resultou no roubo de código de dois dos modelos de inteligência artif",
+    "titulo": "Hacker rouba código de dois modelos de IA do Google no Natal e FBI entra no caso",
+    "url": "noticias/hacker-rouba-codigo-de-dois-modelos-de-ia-do-google-no-natal.html"
+  },
+  {
+    "categoria": "Tecnologia",
+    "categoria2": "Notícias",
+    "tags": [
       "computação quântica",
       "Ciquanta",
       "João Pessoa",
