@@ -3,6 +3,23 @@
     "categoria": "Tecnologia",
     "categoria2": "Notícias",
     "tags": [
+      "Anthropic",
+      "Claude",
+      "privacidade",
+      "inteligência artificial",
+      "vazamento de dados"
+    ],
+    "publicarEm": "",
+    "data": "01/01/2027",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/anthropic-pede-desculpas-apos-dois-incidentes-de-privacidade-1.jpg",
+    "resumo": "A Anthropic, empresa por trás do assistente de inteligência artificial Claude, começou 2027 pedindo desculpas. Em 1º de janeiro, Rahul Patil, chefe de",
+    "titulo": "Anthropic pede desculpas após dois incidentes de privacidade no Claude em uma semana",
+    "url": "noticias/anthropic-pede-desculpas-apos-dois-incidentes-de-privacidade.html"
+  },
+  {
+    "categoria": "Tecnologia",
+    "categoria2": "Notícias",
+    "tags": [
       "chips",
       "Nvidia",
       "H200",
