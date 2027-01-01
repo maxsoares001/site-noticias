@@ -1,5 +1,23 @@
 [
   {
+    "categoria": "Tecnologia",
+    "categoria2": "Notícias",
+    "tags": [
+      "chips",
+      "Nvidia",
+      "H200",
+      "Estados Unidos",
+      "China",
+      "inteligência artificial"
+    ],
+    "publicarEm": "",
+    "data": "01/01/2027",
+    "imagem": "https://pub-163d7735fdd14cbba996224aa09cede6.r2.dev/imagens/quem-esta-vencendo-a-guerra-dos-chips-eua-controlam-as-venda-1.jpg",
+    "resumo": "Se 2026 teve uma guerra silenciosa, foi a dos chips. De um lado, os Estados Unidos tentando limitar o acesso da China aos processadores mais avançados",
+    "titulo": "Quem está vencendo a guerra dos chips? EUA controlam as vendas, China segura a matéria-prima — e o Brasil entrou na lista",
+    "url": "noticias/quem-esta-vencendo-a-guerra-dos-chips-eua-controlam-as-venda.html"
+  },
+  {
     "categoria": "Notícias",
     "categoria2": "",
     "tags": [
